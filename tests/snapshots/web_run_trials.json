@@ -1,0 +1,167 @@
+{
+  "trials": [
+    {
+      "round": 1,
+      "slot": 0,
+      "status": "accepted",
+      "stage": "admission",
+      "reasons": [],
+      "candidate": {
+        "hypothesis": "Hypothesis behind planted.",
+        "mechanism_type": "risk_compensation",
+        "horizon_rationale": "Resolves within a week.",
+        "description": "planted",
+        "code": "alpha = close / open"
+      },
+      "direction": {
+        "mechanism_type": "risk_compensation",
+        "action": "new",
+        "parent": "",
+        "direction": "a risk_compensation direction"
+      },
+      "attempts": [],
+      "stats": {
+        "nodes": 3,
+        "operators": 1,
+        "free_parameters": 0,
+        "free_parameter_ratio": "<number>",
+        "base_fields": [
+          "close",
+          "open"
+        ],
+        "dimension": "pure number"
+      },
+      "metrics": {
+        "ic_mean": "<number>",
+        "ic_t": "<number>",
+        "partial_ic_mean": "<number>",
+        "partial_ic_t": "<number>",
+        "nearest": "",
+        "nearest_correlation": null,
+        "nearest_known": "KLEN (Alpha158Stock, a known factor)",
+        "nearest_known_correlation": "<number>",
+        "decile_returns": [
+          "<number>",
+          "<number>",
+          "<number>",
+          "<number>",
+          "<number>",
+          "<number>",
+          "<number>",
+          "<number>",
+          "<number>",
+          "<number>"
+        ],
+        "coverage": "<number>",
+        "n_days": 515,
+        "start": "2010-01-01",
+        "end": "2011-12-22",
+        "pool_share": "<number>",
+        "overlaps": [],
+        "years_in_direction": 2,
+        "full_years": 2
+      },
+      "collisions": [],
+      "intraday": false,
+      "lineage": {
+        "attempts": 0,
+        "refinements": 0,
+        "mutations": 0,
+        "unevaluated": 0,
+        "accepted": [],
+        "best_child": null,
+        "best_child_t": null,
+        "own_t": "<number>",
+        "fertility": "<number>"
+      },
+      "picked_in": [],
+      "parent_picked": false
+    },
+    {
+      "round": 1,
+      "slot": 1,
+      "status": "failed",
+      "stage": "gate",
+      "reasons": [
+        "line 1: name SecretOp is not in the vocabulary (its fields, operators and builtins)"
+      ],
+      "candidate": {
+        "hypothesis": "Hypothesis behind unknown name.",
+        "mechanism_type": "liquidity",
+        "horizon_rationale": "Resolves within a week.",
+        "description": "unknown name",
+        "code": "alpha = SecretOp(close)"
+      },
+      "direction": {
+        "mechanism_type": "liquidity",
+        "action": "new",
+        "parent": "",
+        "direction": "a liquidity direction"
+      },
+      "attempts": [
+        {
+          "item": {
+            "hypothesis": "Hypothesis behind unknown name.",
+            "mechanism_type": "liquidity",
+            "horizon_rationale": "Resolves within a week.",
+            "description": "unknown name",
+            "code": "alpha = SecretOp(close)"
+          },
+          "stage": "gate",
+          "reasons": [
+            "line 1: name SecretOp is not in the vocabulary (its fields, operators and builtins)"
+          ],
+          "hints": []
+        }
+      ],
+      "stats": null,
+      "metrics": null,
+      "collisions": [],
+      "intraday": false,
+      "lineage": {
+        "attempts": 0,
+        "refinements": 0,
+        "mutations": 0,
+        "unevaluated": 0,
+        "accepted": [],
+        "best_child": null,
+        "best_child_t": null,
+        "own_t": null,
+        "fertility": "<number>"
+      },
+      "picked_in": [],
+      "parent_picked": false
+    }
+  ],
+  "evaluated": [
+    {
+      "round": 1,
+      "slot": 0,
+      "status": "accepted",
+      "factor_direction": 1,
+      "ic_mean": "<number>",
+      "ic_t": "<number>",
+      "partial_ic_mean": "<number>",
+      "partial_ic_t": "<number>",
+      "largest_correlation": "<number>",
+      "threshold": "<number>",
+      "monotonicity": "<number>"
+    }
+  ],
+  "threshold": "<number>",
+  "never_evaluated": [
+    {
+      "stage": "gate",
+      "reason": "line 1: name SecretOp is not in the vocabulary (its fields, operators and builtins)",
+      "rounds": [
+        1
+      ],
+      "trials": [
+        {
+          "round": 1,
+          "slot": 1
+        }
+      ]
+    }
+  ]
+}
